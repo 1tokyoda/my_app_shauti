@@ -1,0 +1,21 @@
+{
+  "appVersionName": "2.0.0",
+  "appVersionCode": 200,
+  "contentVersion": 1,
+  "changelog": "初始内置「算法设计与分析」(325题) 与「新时代理论与实践」(200题)。",
+  "apkUrl": "",
+  "subjects": [
+    {
+      "id": "algo",
+      "name": "算法设计与分析",
+      "version": 1,
+      "url": "banks/algo.json"
+    },
+    {
+      "id": "era",
+      "name": "新时代理论与实践",
+      "version": 1,
+      "url": "banks/era.json"
+    }
+  ]
+}

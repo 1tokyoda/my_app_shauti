@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.studydeck.quiz'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.studydeck.quiz"
+        minSdk 23
+        targetSdk 34
+        versionCode 200
+        versionName "2.0.0"
+    }
+
+    signingConfigs {
+        release {
+            def ksFile = file("../../keystore/studydeck-release.jks")
+            if (ksFile.exists() && System.getenv("KEYSTORE_PASSWORD")) {
+                storeFile ksFile
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS") ?: "studydeck"
+                keyPassword System.getenv("KEY_PASSWORD") ?: System.getenv("KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+}
