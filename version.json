@@ -1,9 +1,9 @@
 {
-  "appVersionName": "2.1.0",
-  "appVersionCode": 210,
+  "appVersionName": "2.2.0",
+  "appVersionCode": 220,
   "contentVersion": 2,
   "changelog": "新增「机器学习」期末选择题库（68题，含解析与来源）；界面更简洁。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.1.0/app-release.1.apk",
+  "apkUrl": "https://wwauc.lanzoum.com/iPOoQ4kfubbc",
   "subjects": [
     {
       "id": "algo",
