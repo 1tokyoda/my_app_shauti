@@ -1,8 +1,8 @@
 {
-  "appVersionName": "2.0.0",
-  "appVersionCode": 200,
-  "contentVersion": 1,
-  "changelog": "初始内置「算法设计与分析」(325题) 与「新时代理论与实践」(200题)。",
+  "appVersionName": "2.1.0",
+  "appVersionCode": 210,
+  "contentVersion": 2,
+  "changelog": "新增「机器学习」期末选择题库（68题，含解析与来源）；隐藏更新源地址配置面板，界面更简洁。",
   "apkUrl": "",
   "subjects": [
     {
@@ -16,6 +16,12 @@
       "name": "新时代理论与实践",
       "version": 1,
       "url": "banks/era.json"
+    },
+    {
+      "id": "ml",
+      "name": "机器学习",
+      "version": 1,
+      "url": "banks/ml.json"
     }
   ]
 }
