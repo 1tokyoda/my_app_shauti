@@ -228,6 +228,10 @@
       border-radius: 999px; font-size: 13px; z-index: 60; max-width: 86vw; text-align: center;
     }
     .empty-state { text-align: center; padding: 36px 16px; color: var(--muted); font-size: 14px; }
+    .dl-wrap { margin-top: 12px; }
+    .dl-bar { height: 10px; border-radius: 999px; background: var(--surface-soft); overflow: hidden; }
+    .dl-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #2b8c80); border-radius: 999px; transition: width 0.2s ease; }
+    .dl-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 6px; }
   </style>
 </head>
 <body>
@@ -343,7 +347,7 @@
     <section id="viewUpdates" class="hidden">
       <div class="card">
         <h3 style="margin:0 0 10px;">版本与更新</h3>
-        <div class="kv-row"><span class="kv-label">应用版本</span><span class="kv-val" id="infoAppVersion">v2.1.0 (Code 210)</span></div>
+        <div class="kv-row"><span class="kv-label">应用版本</span><span class="kv-val" id="infoAppVersion">v2.2.0 (Code 220)</span></div>
         <div class="kv-row"><span class="kv-label">当前题库版本</span><span class="kv-val" id="infoContentVersion">v2</span></div>
         <div class="kv-row"><span class="kv-label">已安装科目</span><span class="kv-val" id="infoSubjects">3 科</span></div>
         <div class="kv-row"><span class="kv-label">上次检查时间</span><span class="kv-val" id="infoLastCheck">尚未检查</span></div>
@@ -385,8 +389,8 @@
 
   <script>
     const APP_CONFIG = {
-      appVersionName: "2.1.0",
-      appVersionCode: 210,
+      appVersionName: "2.2.0",
+      appVersionCode: 220,
       defaultContentVersion: 2,
       defaultUpdateUrl: "https://1tokyoda.github.io/my_app_shauti/version.json"
     };
@@ -665,7 +669,62 @@
         title.textContent = `发现新版本 v${upd.data.appVersionName || upd.data.appVersionCode}`;
         body.textContent = upd.data.changelog || "包含界面优化或新功能，建议下载安装新版 APK。";
         const later = document.createElement("button"); later.className = "btn"; later.textContent = "稍后再说"; later.onclick = () => modal.classList.add("hidden");
-        const go = document.createElement("button"); go.className = "btn primary"; go.textContent = "下载新版 APK"; go.onclick = () => { modal.classList.add("hidden"); window.open(upd.data.apkUrl, "_blank"); };
+        const go = document.createElement("button"); go.className = "btn primary"; go.textContent = "立即更新";
+        go.onclick = () => {
+          const hasBridge = window.AndroidUpdater && typeof window.AndroidUpdater.downloadAndInstall === "function";
+          if (!hasBridge) {
+            modal.classList.add("hidden");
+            window.open(upd.data.apkUrl, "_blank");
+            return;
+          }
+          actions.innerHTML = "";
+          const wrap = document.createElement("div"); wrap.className = "dl-wrap";
+          wrap.innerHTML = `<div class="dl-bar"><div class="dl-fill" id="dlFill"></div></div><div class="dl-meta"><span id="dlStatus">正在连接服务器...</span><span id="dlPct">0%</span></div>`;
+          body.textContent = `正在下载新版本 v${upd.data.appVersionName || upd.data.appVersionCode}，完成后将自动拉起系统安装界面...`;
+          body.appendChild(wrap);
+
+          const fmtMb = n => (n / 1048576).toFixed(1) + " MB";
+          window.__onApkProgress = (pct, got, total) => {
+            const fill = document.getElementById("dlFill");
+            const st = document.getElementById("dlStatus");
+            const pt = document.getElementById("dlPct");
+            if (!fill || !st || !pt) return;
+            if (pct >= 0) {
+              fill.style.width = pct + "%";
+              pt.textContent = pct + "%";
+              st.textContent = total > 0 ? `${fmtMb(got)} / ${fmtMb(total)}` : fmtMb(got);
+            } else {
+              fill.style.width = "40%";
+              pt.textContent = "下载中";
+              st.textContent = fmtMb(got);
+            }
+          };
+          window.__onApkReady = () => {
+            const st = document.getElementById("dlStatus");
+            if (st) st.textContent = "下载完成，已拉起安装界面";
+            const closeBtn = document.createElement("button"); closeBtn.className = "btn"; closeBtn.textContent = "关闭";
+            closeBtn.onclick = () => modal.classList.add("hidden");
+            actions.innerHTML = ""; actions.appendChild(closeBtn);
+          };
+          window.__onApkNeedPermission = () => {
+            body.textContent = "请先在弹出的系统设置中开启「允许安装未知应用」，然后返回再次点击安装。";
+            const retry = document.createElement("button"); retry.className = "btn primary"; retry.textContent = "重新安装";
+            retry.onclick = () => go.onclick();
+            const closeBtn = document.createElement("button"); closeBtn.className = "btn"; closeBtn.textContent = "稍后";
+            closeBtn.onclick = () => modal.classList.add("hidden");
+            actions.innerHTML = ""; actions.append(closeBtn, retry);
+          };
+          window.__onApkError = (msg) => {
+            body.textContent = `下载失败：${msg || "网络超时或地址无效"}`;
+            const browser = document.createElement("button"); browser.className = "btn"; browser.textContent = "改用浏览器下载";
+            browser.onclick = () => { modal.classList.add("hidden"); window.open(upd.data.apkUrl, "_blank"); };
+            const retry = document.createElement("button"); retry.className = "btn primary"; retry.textContent = "重试";
+            retry.onclick = () => go.onclick();
+            actions.innerHTML = ""; actions.append(browser, retry);
+          };
+
+          window.AndroidUpdater.downloadAndInstall(upd.data.apkUrl);
+        };
         actions.append(later, go);
       } else {
         title.textContent = `发现新题库 v${upd.data.contentVersion}`;
