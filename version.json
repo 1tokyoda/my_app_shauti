@@ -3,7 +3,7 @@
   "appVersionCode": 230,
   "contentVersion": 3,
   "changelog": "新增填空题自动判题与错题乱序测试，优化错题管理。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.3.0/app-release.apk",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.3.0/app-release_v2.3.0.apk",
   "subjects": [
     {
       "id": "algo",
