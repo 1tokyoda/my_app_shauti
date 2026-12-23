@@ -1,14 +1,14 @@
 {
-  "appVersionName": "2.4.0",
-  "appVersionCode": 240,
+  "appVersionName": "2.4.1",
+  "appVersionCode": 241,
   "contentVersion": 4,
-  "changelog": "新增机器学习判断题与复习库导出，优化体验。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.4.0/app-release_v2.4.0.apk",
+  "changelog": "新增机器学习判断题与复习库导出；移除算法设计判断题；优化体验。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.4.0/app-release.apk",
   "subjects": [
     {
       "id": "algo",
       "name": "算法设计与分析",
-      "version": 1,
+      "version": 2,
       "url": "banks/algo.json"
     },
     {
