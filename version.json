@@ -3,7 +3,7 @@
   "appVersionCode": 241,
   "contentVersion": 4,
   "changelog": "新增机器学习判断题与复习库导出；移除算法设计判断题；优化体验。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.4.1/app-release.apk",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.4.1/app-release_v2.4.1.apk",
   "subjects": [
     {
       "id": "algo",
