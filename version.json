@@ -1,9 +1,9 @@
 {
-  "appVersionName": "2.3.0",
-  "appVersionCode": 230,
-  "contentVersion": 3,
-  "changelog": "新增填空题自动判题与错题乱序测试，优化错题管理。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.3.0/app-release_v2.3.0.apk",
+  "appVersionName": "2.4.0",
+  "appVersionCode": 240,
+  "contentVersion": 4,
+  "changelog": "新增机器学习判断题与复习库导出，优化体验。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.4.0/app-release_v2.4.0.apk",
   "subjects": [
     {
       "id": "algo",
@@ -20,7 +20,7 @@
     {
       "id": "ml",
       "name": "机器学习",
-      "version": 2,
+      "version": 3,
       "url": "banks/ml.json"
     }
   ]
