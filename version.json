@@ -1,10 +1,16 @@
 {
-  "appVersionName": "2.4.1",
-  "appVersionCode": 241,
+  "appVersionName": "2.5.0",
+  "appVersionCode": 250,
   "contentVersion": 5,
-  "changelog": "新增机器学习判断题与复习库导出；移除算法设计判断题；优化体验。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.4.1/app-release_v2.4.1.apk",
+  "changelog": "新增英语板块（听力单选/填空、阅读与翻译框架）；支持重刷进度、分批错题测试、独立收藏夹与题库分科切换。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.5.0/app-release.apk",
   "subjects": [
+    {
+      "id": "eng",
+      "name": "英语",
+      "version": 1,
+      "url": "banks/eng.json"
+    },
     {
       "id": "algo",
       "name": "算法设计与分析",

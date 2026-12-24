@@ -1,0 +1,1589 @@
+{
+  "id": "eng",
+  "name": "英语",
+  "description": "研究生英语（听力单选 / 听力填空 / 阅读理解）",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eng_U1-01",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "What life event will affect one’s identity according to their last class?",
+      "options": [
+        "Getting a new skill.",
+        "Making new friends.",
+        "Having a new hobby.",
+        "Getting a job."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"Last class we discussed life events that affect one’s identity; for example, getting married, and getting a job.\" 上节课提到影响身份认同的人生事件是结婚和找工作，故选 D。"
+    },
+    {
+      "id": "eng_U1-02",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "What is the topic for today’s class?",
+      "options": [
+        "Changing majors.",
+        "School transfer.",
+        "Key events in education.",
+        "Self-identity."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"Today, I’d like to focus on key events in education.\" 教授明确指出本节课聚焦于教育过程中的关键事件，故选 C。"
+    },
+    {
+      "id": "eng_U1-03",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "What did Tom want to be in the first place?",
+      "options": [
+        "A professor.",
+        "A journalist.",
+        "A writer.",
+        "A doctor."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"One student I spoke to, Tom, told me he’d always wanted to be a doctor.\" 汤姆的父亲和叔叔都是医生，他最初想当医生，后来上了写作研讨课才改想当记者，故选 D。"
+    },
+    {
+      "id": "eng_U1-04",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "Which of the following statements is true about Ben?",
+      "options": [
+        "He changed his major.",
+        "He planned to work in computer science.",
+        "He was not good at biology.",
+        "He was not good at computer science."
+      ],
+      "answer": 0,
+      "explanation": "原文定位：\"Ben had planned to be a computer science major. But, then he took a couple of biology classes and discovered not only was he good at it, but that he loved it. He changed major. Now he plans to work in biotech.\" 故选 A。"
+    },
+    {
+      "id": "eng_U1-05",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "Which of the following statements is true about Sonya?",
+      "options": [
+        "Her friends thought she was shy.",
+        "Her parents advised her to study business.",
+        "Her story shows achievements can lead to new identity.",
+        "She was worried about getting a job with psychology."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"I really like psychology, but I was concerned about getting a job with a psychology major.\" 索尼娅性格外向（并非害羞），是学习小组的朋友（并非父母）建议她学商科，成就带来新身份是哈桑的例子，故选 D。"
+    },
+    {
+      "id": "eng_U1-06",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "Tom wanted to be like them. \"Them\" refers to his father and __________.",
+      "answer": "uncle",
+      "explanation": "原文定位：\"His father was a doctor. His uncle was a doctor. He wanted to be like them.\" them 指代他的父亲和叔叔。"
+    },
+    {
+      "id": "eng_U1-07",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "When the professor said, \"It’s one from a student named Ben majoring in biology.\" \"It\" refers to another __________ from the research.",
+      "answer": "example",
+      "explanation": "原文定位：\"Here’s another example from research. It’s one from a student named Ben majoring in biology.\" It 指代研究中的另一个例子。"
+    },
+    {
+      "id": "eng_U1-08",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "Hassan said, \"It was when I made the swim team earlier this year.\" \"It\" refers to his __________ __________.",
+      "answer": "defining moment",
+      "explanation": "原文定位：\"well, my defining moment was a little different. It was when I made the swim team earlier this year.\" It 指代他的决定性时刻。"
+    },
+    {
+      "id": "eng_U1-09",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "Sonya said, \"They suggested I study business.\" \"They\" refers to her __________.",
+      "answer": "friends",
+      "explanation": "原文定位：\"My friends know I like to talk to lots of people. I’m outgoing. They suggested I study business.\" They 指代她学习小组里的朋友。"
+    },
+    {
+      "id": "eng_U1-10",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "Which of the following about photo IDs is NOT mentioned in the lecture?",
+      "options": [
+        "An identification number.",
+        "One’s height.",
+        "A security chip.",
+        "One’s gender."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"these IDs typically include a person’s photo, name, nationality, gender (male or female), and an identification number. It may also include the hair color, eye color, and height of the person.\" 未提及安全芯片（security chip），故选 C。"
+    },
+    {
+      "id": "eng_U1-11",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "Why are passwords unreliable?",
+      "options": [
+        "They can be forgotten.",
+        "They can be too short.",
+        "They can be changed.",
+        "They can be stolen."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"this information could be stolen and used by somebody else.\" 密码可能被窃取盗用，无法保证输入者是账户真正所有者，故选 D。"
+    },
+    {
+      "id": "eng_U1-12",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "Why are fingerprints reliable?",
+      "options": [
+        "They’ve been used for a long time.",
+        "They’re easy to carry.",
+        "Many countries use them.",
+        "Each fingerprint is unique."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"Do you know why each fingerprint is unique? It’s because the skin on each of our fingers has a unique pattern.\" 每个指纹的纹路都是独一无二的，故选 D。"
+    },
+    {
+      "id": "eng_U1-13",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "How should the person speak when using voice for identification?",
+      "options": [
+        "He should speak as loudly as possible.",
+        "He should speak as clearly as possible.",
+        "He should speak at the same pace as the recording.",
+        "He should speak the same words as the recording."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"the user records themselves saying a short sentence. Later, when they want to access the account... they repeat the sentence.\" 用户需要重复与录音相同的句子，故选 D。"
+    },
+    {
+      "id": "eng_U1-14",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "What is the disadvantage of DNA testing according to what you have heard?",
+      "options": [
+        "It takes a long time.",
+        "It’s expensive to do.",
+        "It isn’t totally certain.",
+        "It must be done in a lab."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"they can’t say with absolute certainty that two DNA samples are from the same person, and for this reason, DNA testing is not 100% reliable.\" 实验室只能给出概率，不能绝对肯定，故选 C。"
+    },
+    {
+      "id": "eng_U1-15",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "Why does the speaker mention that \"the iris doesn’t change over time\"?",
+      "options": [
+        "To describe the color of the iris.",
+        "To indicate an advantage.",
+        "To explain why it’s flat.",
+        "To show how it’s scanned."
+      ],
+      "answer": 1,
+      "explanation": "原文定位：\"iris recognition is especially good for identification. There are a couple of reasons for this. First, because the iris is inside the eye and well-protected from damage, it doesn’t change over time.\" 这是在说明虹膜识别的第一大优势，故选 B。"
+    },
+    {
+      "id": "eng_U1-16",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 2 - Academic listening skill Task 2 Step 1",
+      "sourceAudio": "Listening 2 part of Beyond the ID card.mp3",
+      "stem": "OK, __________ passwords, user IDs and PINs – personal identification numbers?",
+      "answer": "so what about",
+      "explanation": "课件原文话题转换句型：\"OK, so what about passwords, user IDs and PINs – personal identification numbers?\""
+    },
+    {
+      "id": "eng_U1-17",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 2 - Academic listening skill Task 2 Step 1",
+      "sourceAudio": "Listening 2 part of Beyond the ID card.mp3",
+      "stem": "Now, let’s __________ biometrics.",
+      "answer": "turn our attention to",
+      "explanation": "课件原文话题转换句型：\"Now, let’s turn our attention to biometrics.\""
+    },
+    {
+      "id": "eng_U1-18",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Listening 2 - Academic listening skill Task 2 Step 1",
+      "sourceAudio": "Listening 2 part of Beyond the ID card.mp3",
+      "stem": "__________ biometrics I want to cover: it’s iris recognition.",
+      "answer": "Let's move on to the last type of",
+      "explanation": "课件原文话题转换句型：\"Let’s move on to the last type of biometrics I want to cover: it’s iris recognition.\""
+    },
+    {
+      "id": "eng_U1-19",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Critical thinking - Causation vs Correlation",
+      "sourceAudio": "U1 periods 1&2 Slide 48",
+      "stem": "You hit your toe on the table leg and your toe swelled.",
+      "options": [
+        "Causation",
+        "Correlation"
+      ],
+      "answer": 0,
+      "explanation": "脚趾撞到桌腿直接导致脚趾肿胀，属于因果关系（Causation）。"
+    },
+    {
+      "id": "eng_U1-20",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Critical thinking - Causation vs Correlation",
+      "sourceAudio": "U1 periods 1&2 Slide 48",
+      "stem": "Sales of ice cream are up. So are sales of beer.",
+      "options": [
+        "Causation",
+        "Correlation"
+      ],
+      "answer": 1,
+      "explanation": "两者都受天气变热这一第三因素影响而同时上升，属于相关关系（Correlation）。"
+    },
+    {
+      "id": "eng_U1-21",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Critical thinking - Causation vs Correlation",
+      "sourceAudio": "U1 periods 1&2 Slide 48",
+      "stem": "Sally forgot her password and could not log in her bank account.",
+      "options": [
+        "Causation",
+        "Correlation"
+      ],
+      "answer": 0,
+      "explanation": "忘记密码直接导致无法登录银行账户，属于因果关系（Causation）。"
+    },
+    {
+      "id": "eng_U1-22",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Critical thinking - Causation vs Correlation",
+      "sourceAudio": "U1 periods 1&2 Slide 48",
+      "stem": "Students who pay for extra math classes often get lower test scores.",
+      "options": [
+        "Causation",
+        "Correlation"
+      ],
+      "answer": 1,
+      "explanation": "通常是本身成绩偏弱的学生更倾向报补习班，并非补课导致低分，属于相关关系（Correlation）。"
+    },
+    {
+      "id": "eng_U1-23",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Critical thinking - Causation vs Correlation",
+      "sourceAudio": "U1 periods 1&2 Slide 48",
+      "stem": "The higher the GDP in one area, the lower the marriage rate.",
+      "options": [
+        "Causation",
+        "Correlation"
+      ],
+      "answer": 1,
+      "explanation": "GDP 与结婚率随社会发展同时变化，无单一直接因果关系，属于相关关系（Correlation）。"
+    },
+    {
+      "id": "eng_U1-24",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Critical thinking - Causation vs Correlation",
+      "sourceAudio": "U1 periods 1&2 Slide 48",
+      "stem": "Taller people have larger shoe sizes and shorter people have smaller ones.",
+      "options": [
+        "Causation",
+        "Correlation"
+      ],
+      "answer": 1,
+      "explanation": "身高和脚码受骨骼发育等共同因素影响而同步变化，属于相关关系（Correlation）。"
+    },
+    {
+      "id": "eng_U1-25",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Viewing - History of identification",
+      "sourceAudio": "U1导入动画-身份证历史.mp4",
+      "stem": "Write down the year when zhaoshentie was invented or first used: about __________.",
+      "answer": "300 B.C.",
+      "explanation": "课件 Slide 6 官方答案：zhaoshentie — about 300 B.C.。"
+    },
+    {
+      "id": "eng_U1-26",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Viewing - History of identification",
+      "sourceAudio": "U1导入动画-身份证历史.mp4",
+      "stem": "Write down the time when passports were invented or first used: the __________.",
+      "answer": "1410s",
+      "explanation": "课件 Slide 6 官方答案：passports — the 1410s。"
+    },
+    {
+      "id": "eng_U1-27",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Viewing - History of identification",
+      "sourceAudio": "U1导入动画-身份证历史.mp4",
+      "stem": "Write down the time when DNA testing was invented or first used: the __________.",
+      "answer": "1980s",
+      "explanation": "课件 Slide 6 官方答案：DNA testing — the 1980s。"
+    },
+    {
+      "id": "eng_U1-28",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U1 · Viewing - History of identification",
+      "sourceAudio": "U1导入动画-身份证历史.mp4",
+      "stem": "Write down the time when iris recognition was invented or first used: the __________.",
+      "answer": "1990s",
+      "explanation": "课件 Slide 6 官方答案：iris recognition — the 1990s。"
+    },
+    {
+      "id": "eng_U1-29",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Cross-cultural Video - Collectivism vs Individualism",
+      "sourceAudio": "U1素材动画-集体个人.mp4",
+      "stem": "Collectivist cultures place greater value on collaboration and cooperation.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "根据课件 Slide 9：集体主义文化被称为 “we” cultures，人们合作解决问题、实现目标，重视协作，故正确。"
+    },
+    {
+      "id": "eng_U1-30",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Cross-cultural Video - Collectivism vs Individualism",
+      "sourceAudio": "U1素材动画-集体个人.mp4",
+      "stem": "Individualistic cultures encourage people to do what is best for society.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "根据课件 Slide 10：个人主义文化被称为 “me” cultures，鼓励人们做对自己最有利的事（do what is best for themselves），而非对社会最有利的事，故错误。"
+    },
+    {
+      "id": "eng_U1-31",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Cross-cultural Video - Collectivism vs Individualism",
+      "sourceAudio": "U1素材动画-集体个人.mp4",
+      "stem": "A direct way of communication is often appreciated in collectivist cultures.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "根据课件 Slide 10：直接坦率的沟通方式（prefer to talk straight）是个人主义文化的特点，集体主义文化更重视和谐与委婉照顾他人感受，故错误。"
+    },
+    {
+      "id": "eng_U1-32",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Cross-cultural Video - Collectivism vs Individualism",
+      "sourceAudio": "U1素材动画-集体个人.mp4",
+      "stem": "Independence is very important in individualistic cultures.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "根据课件 Slide 10：个人主义文化高度重视自立与独立（self-reliance and independence are highly valued），故正确。"
+    },
+    {
+      "id": "eng_U1-33",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "According to Life events, what happened to Tom and what career goal did he pursue?",
+      "options": [
+        "Took a writing seminar; journalism.",
+        "Took some biology classes; biotech.",
+        "Thought that the professor was fantastic; engineering.",
+        "Made the swim team; sports management."
+      ],
+      "answer": 0,
+      "explanation": "原匹配题转单选：Tom 选修了写作研讨课（took a writing seminar），决定以后从事新闻业（journalism）。"
+    },
+    {
+      "id": "eng_U1-34",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "According to Life events, what happened to Ben and what field did he want to work in?",
+      "options": [
+        "Took a writing seminar; journalism.",
+        "Took some biology classes; biotech.",
+        "Was influenced by the study group; business.",
+        "Made the swim team; sports management."
+      ],
+      "answer": 1,
+      "explanation": "原匹配题转单选：Ben 上了几节生物课（took some biology classes），转专业后计划从事生物技术领域（biotech）。"
+    },
+    {
+      "id": "eng_U1-35",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "According to Life events, what happened to Dan and what did he decide to major in?",
+      "options": [
+        "Took a writing seminar; journalism.",
+        "Was influenced by the study group; business.",
+        "Thought that the professor was fantastic; engineering.",
+        "Took some biology classes; biotech."
+      ],
+      "answer": 2,
+      "explanation": "原匹配题转单选：Dan 觉得工程导论课教授非常棒（thought that the professor was fantastic），决定主修工程学（engineering）。"
+    },
+    {
+      "id": "eng_U1-36",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "According to Life events, what happened to Hassan earlier this year and what did he change his major to?",
+      "options": [
+        "Made the swim team; sports management.",
+        "Thought that the professor was fantastic; engineering.",
+        "Took a writing seminar; journalism.",
+        "Was influenced by the study group; business."
+      ],
+      "answer": 0,
+      "explanation": "原匹配题转单选：Hassan 今年早些时候入选了游泳队（made the swim team），将专业改为体育管理（sports management）。"
+    },
+    {
+      "id": "eng_U1-37",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 1 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 1 life events.mp3",
+      "stem": "According to Life events, what happened to Sonya and what did her friends advise her to study?",
+      "options": [
+        "Took some biology classes; biotech.",
+        "Was influenced by the study group; business.",
+        "Made the swim team; sports management.",
+        "Thought that the professor was fantastic; engineering."
+      ],
+      "answer": 1,
+      "explanation": "原匹配题转单选：Sonya 受到学习小组朋友的影响（was influenced by the study group），决定学习商科（business）。"
+    },
+    {
+      "id": "eng_U1-38",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U1 · Listening 2 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 2 Beyond the ID card.mp3",
+      "stem": "In Beyond the ID card, which is the correct order in which the identification methods are mentioned?",
+      "options": [
+        "photo IDs -> PINs -> fingerprint recognition -> voice recognition -> DNA testing -> iris recognition",
+        "photo IDs -> fingerprint recognition -> PINs -> voice recognition -> DNA testing -> iris recognition",
+        "photo IDs -> PINs -> voice recognition -> fingerprint recognition -> iris recognition -> DNA testing",
+        "photo IDs -> PINs -> fingerprint recognition -> DNA testing -> voice recognition -> iris recognition"
+      ],
+      "answer": 0,
+      "explanation": "原排序题转单选：课件 Slide 28 官方顺序为 photo IDs (1) → PINs (2) → fingerprint recognition (3) → voice recognition (4) → DNA testing (5) → iris recognition (6)。"
+    },
+    {
+      "id": "eng_U2-01",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What is the most important principle of good design according to Jack?",
+      "options": [
+        "It should be innovative.",
+        "It should be long-lasting.",
+        "It should be environmentally friendly.",
+        "It should make the product understandable."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"And the most important one, I think, is that it should make the product understandable.\" 杰克认为最重要的是让产品易于理解，故选 D。"
+    },
+    {
+      "id": "eng_U2-02",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "Why is the Braun calculator mentioned?",
+      "options": [
+        "It is a poorly designed product.",
+        "It is a product designed by Rams.",
+        "It is a product designed in the 1970s.",
+        "It is a product innovatively designed."
+      ],
+      "answer": 1,
+      "explanation": "原文定位：\"You know the classic Braun calculator? Rams designed that and you can see the influence in the iPhone calculator today.\" 提及博朗计算器是因为它是拉姆斯的代表设计，故选 B。"
+    },
+    {
+      "id": "eng_U2-03",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What does Marta think about her coffee machine?",
+      "options": [
+        "It costs more money than necessary.",
+        "It is difficult to operate.",
+        "It does not need a complicated instruction manual.",
+        "It has few good features."
+      ],
+      "answer": 1,
+      "explanation": "原文定位：\"I still don’t really understand how to use it. It’s got lots of great features, but I seem to spend more time reading the instruction manual than I do drinking the coffee.\" 玛塔认为咖啡机很难操作，故选 B。"
+    },
+    {
+      "id": "eng_U2-04",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What does Marta choose to evaluate for her assignment?",
+      "options": [
+        "A TV remote.",
+        "A coffee machine.",
+        "A measuring jug.",
+        "An automatic door."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"Oh, how about the glass measuring jug you use in the kitchen?\" 最终玛塔选择了厨房玻璃量杯作为作业评价对象，故选 C。"
+    },
+    {
+      "id": "eng_U2-05",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What can we infer about the Braun calculator?",
+      "options": [
+        "It is complicated.",
+        "It has unnecessary features.",
+        "It has a simple design.",
+        "It is no longer in production."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：拉姆斯不推崇过多不必要功能，玛塔也说不擅长科技的爸爸用起来也能理解，可推断博朗计算器设计简洁，故选 C。"
+    },
+    {
+      "id": "eng_U2-06",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What can we infer about Don Norman?",
+      "options": [
+        "He thinks designers can ignore the users of their products.",
+        "He thinks doors are usually badly designed.",
+        "He is interested in everyday items being simple to use.",
+        "He thinks products should clearly state how they should be used."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"He believes in what he calls ‘designing for humans’... We shouldn’t need written instructions like ‘pull’ or ‘push’ to figure out what to do – it should be obvious from the design.\" 他关注的是日常用品本身应简单易用，而非靠文字说明，故选 C。"
+    },
+    {
+      "id": "eng_U2-07",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What was Marta’s kitchen jug designed to be most useful for?",
+      "options": [
+        "Preserving food.",
+        "Mixing powder.",
+        "Measuring hot liquids.",
+        "Boiling water."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"milliliters printed on the side so you can measure liquids\" + \"it pioneered the use of a new heat-proof glass\"（耐热玻璃+毫升刻度），可推断它最适用于量取热液体，故选 C。"
+    },
+    {
+      "id": "eng_U2-08",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "What can we infer about Marta?",
+      "options": [
+        "She is a fast learner.",
+        "She admires her father’s understanding of technology.",
+        "She is lazy.",
+        "She lives in a university dormitory."
+      ],
+      "answer": 2,
+      "explanation": "推理依据：对话中提到她不仅错过了课（the class I missed），阅读进度还落后，且杰克反问 \"Again?\"（暗示她经常如此）；此外她至今没选好作业产品、几个月前买的咖啡机也没搞懂怎么用。对比其余三项：A（学得快）不符，B（崇拜父亲懂科技，原文恰恰相反说父亲不擅长科技）错误，D（住大学宿舍）原文完全无提及。综合推断本题答案为 C。"
+    },
+    {
+      "id": "eng_U2-09",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the outline: (1) __________: alter our perception of the world.",
+      "answer": "similarity between AR and VR",
+      "explanation": "课件 Slide 33 官方答案：similarity between AR and VR。"
+    },
+    {
+      "id": "eng_U2-10",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the outline: (2) definition: __________ (Ex.: Pokémon Go).",
+      "answer": "augmented reality",
+      "explanation": "课件 Slide 33 官方答案：definition: augmented reality（已去掉 definition: 前缀，仅填核心术语）。"
+    },
+    {
+      "id": "eng_U2-11",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the outline: (3) definition: __________.",
+      "answer": "virtual reality",
+      "explanation": "课件 Slide 33 官方答案：definition: virtual reality（已去掉 definition: 前缀，仅填核心术语）。"
+    },
+    {
+      "id": "eng_U2-12",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Uses of AR and VR today (first item besides Entertainment): (4) __________.",
+      "answer": "aviation",
+      "explanation": "课件 Slide 34 官方答案：aviation（航空）。"
+    },
+    {
+      "id": "eng_U2-13",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Uses of AR and VR today (second item besides Entertainment): (5) __________.",
+      "answer": "medicine",
+      "explanation": "课件 Slide 34 官方答案：medicine（医学）。"
+    },
+    {
+      "id": "eng_U2-14",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "AR and VR in the future (first item besides Fashion): (6) __________.",
+      "answer": "haptic feedback",
+      "explanation": "课件 Slide 34 官方答案：haptic feedback（触觉反馈）。"
+    },
+    {
+      "id": "eng_U2-15",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "AR and VR in the future (second item besides Fashion): (7) __________.",
+      "answer": "blended AR and VR experience",
+      "explanation": "课件 Slide 34 官方答案：blended AR and VR experience（AR 与 VR 融合体验）。"
+    },
+    {
+      "id": "eng_U2-16",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ alter(s) our perception of reality.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 2,
+      "explanation": "课件 Slide 35 官方答案：Both。AR 和 VR 的共同点是都旨在改变我们对世界的感知。"
+    },
+    {
+      "id": "eng_U2-17",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ combine(s) the real environment with artificial images.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 0,
+      "explanation": "课件 Slide 35 官方答案：AR。增强现实将计算机生成内容叠加在现实环境之上。"
+    },
+    {
+      "id": "eng_U2-18",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ require(s) a special headset.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 35 官方答案：VR。虚拟现实需要通过专门设计的头戴式设备进入。"
+    },
+    {
+      "id": "eng_U2-19",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ is / are used for entertainment and play.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 2,
+      "explanation": "课件 Slide 35 官方答案：Both。原文：\"both technologies have been used successfully for entertainment and play.\""
+    },
+    {
+      "id": "eng_U2-20",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ is / are used for training pilots.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 35 官方答案：VR。飞行模拟器采用 VR 技术训练飞行员。"
+    },
+    {
+      "id": "eng_U2-21",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ is / are used to train surgeons.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 35 官方答案：VR。原文：\"virtual reality has been used to train surgeons.\""
+    },
+    {
+      "id": "eng_U2-22",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "__________ will soon include haptic feedback.",
+      "options": [
+        "AR",
+        "VR",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 35 官方答案：VR。原文：\"One is the addition of haptic feedback to the virtual reality environment.\""
+    },
+    {
+      "id": "eng_U2-23",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the definition: __________ something means to add to it or increase it.",
+      "answer": "To augment",
+      "explanation": "课件 Slide 42 官方答案：To augment。"
+    },
+    {
+      "id": "eng_U2-24",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the definition: _________________ is a technology that layers or puts computer-generated content on top of the existing environment.",
+      "answer": "Augmented reality",
+      "explanation": "课件 Slide 42 官方答案：Augmented reality。"
+    },
+    {
+      "id": "eng_U2-25",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the definition: _____________ is an artificial, computer-generated simulation – that means a copy – of a real-world environment.",
+      "answer": "Virtual reality",
+      "explanation": "课件 Slide 42 官方答案：Virtual reality。"
+    },
+    {
+      "id": "eng_U2-26",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the definition: Let’s say you have a patient with _______________, which is a fear of spiders.",
+      "answer": "arachnophobia",
+      "explanation": "课件 Slide 42 官方答案：arachnophobia（蜘蛛恐惧症）。"
+    },
+    {
+      "id": "eng_U2-27",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U2 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2 VR and AR.mp3",
+      "stem": "Complete the definition: The term \"__________\" is defined as \"relating to the sense of touch.\"",
+      "answer": "haptic",
+      "explanation": "课件 Slide 42 官方答案：haptic（触觉的）。"
+    },
+    {
+      "id": "eng_U2-28",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Cross-cultural Video - Ming-style vs Baroque furniture",
+      "sourceAudio": "U2素材动画-明式家具.mp4",
+      "stem": "The classical Chinese furniture design was at its peak during the Ming Dynasty.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "明代是中国古典家具设计的巅峰时期，故正确。"
+    },
+    {
+      "id": "eng_U2-29",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Cross-cultural Video - Ming-style vs Baroque furniture",
+      "sourceAudio": "U2素材动画-明式家具.mp4",
+      "stem": "The Ming-style furniture was inexpensive because there were not many decorations.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 9 指出明式家具采用名贵木材（precious wood）且工艺精湛（superb craftsmanship），并非廉价。"
+    },
+    {
+      "id": "eng_U2-30",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Cross-cultural Video - Ming-style vs Baroque furniture",
+      "sourceAudio": "U2素材动画-明式家具.mp4",
+      "stem": "The nobility adopted the baroque style to show off their wealth and power.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "课件 Slide 11 指出欧洲巴洛克风格受天主教审美影响，旨在展示财富与权力（exhibit their wealth and power），故正确。"
+    },
+    {
+      "id": "eng_U2-31",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U2 · Listening 1 - Global listening Task 1 (converted to single choice)",
+      "sourceAudio": "Listening 1 Principles of good design.mp3",
+      "stem": "In Principles of good design, which is the correct order in which the products are mentioned?",
+      "options": [
+        "the Braun calculator -> Norman doors -> coffee machine -> TV remote -> microwave -> measuring jug",
+        "the Braun calculator -> Norman doors -> TV remote -> microwave -> coffee machine -> measuring jug",
+        "Norman doors -> the Braun calculator -> TV remote -> microwave -> coffee machine -> measuring jug",
+        "the Braun calculator -> TV remote -> Norman doors -> microwave -> coffee machine -> measuring jug"
+      ],
+      "answer": 1,
+      "explanation": "原排序题转单选：课件 Slide 16 官方顺序为 the Braun calculator (1) → Norman doors (2) → TV remote (3) → microwave (4) → coffee machine (5) → measuring jug (6)。"
+    },
+    {
+      "id": "eng_U3-01",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Global listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "What is the main focus of the podcast?",
+      "options": [
+        "There are germs everywhere.",
+        "There are ideas about germs that aren’t correct.",
+        "There are good and bad germs.",
+        "There are ideas about germs that are well-known by the public."
+      ],
+      "answer": 1,
+      "explanation": "播客标题为 Germ myths，围绕关于病菌的常见错误观念（纸币、飞机循环空气、厨房、五秒原则）进行辟谣，故选 B。"
+    },
+    {
+      "id": "eng_U3-02",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Global listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Why does Dr. Mitchell mention \"good bacteria\"?",
+      "options": [
+        "To illustrate bacteria are inevitable.",
+        "To prove that bacteria are not dangerous.",
+        "To indicate bacteria are on all food.",
+        "To show some bacteria aren’t harmful."
+      ],
+      "answer": 3,
+      "explanation": "原文定位：\"Most are not harmful, and, in fact, some ‘good’ bacteria in our bodies help us to digest food.\" 说明有些细菌不仅无害还有益，故选 D。"
+    },
+    {
+      "id": "eng_U3-03",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Global listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "According to the podcast, what is the myth about airplanes?",
+      "options": [
+        "People get sick because other passengers are ill.",
+        "People get sick because the air is cool.",
+        "People get sick because the air recirculates.",
+        "People get sick because there is not enough air."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"people claim that they get sick when they fly because the air is circulated and recirculated on the plane the whole flight.\" 这是被博士辟谣的飞机循环空气误区，故选 C。"
+    },
+    {
+      "id": "eng_U3-04",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Global listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "What does Dr. Mitchell believe about the \"five-second rule\"?",
+      "options": [
+        "It is a myth.",
+        "It is reasonable.",
+        "It is true.",
+        "It is funny."
+      ],
+      "answer": 0,
+      "explanation": "原文定位：\"Here’s another myth related to the kitchen floor: the ‘five-second rule.’... That’s not valid, of course.\" 故选 A。"
+    },
+    {
+      "id": "eng_U3-05",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Global listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Which of the following is NOT discussed in the podcast?",
+      "options": [
+        "Germs on money.",
+        "Germs on airplanes.",
+        "Germs on keyboards.",
+        "Germs on kitchen floors."
+      ],
+      "answer": 2,
+      "explanation": "全文依次讨论了纸币硬币上的病菌、飞机上的循环空气、厨房地板和五秒原则，并未提到键盘（keyboards），故选 C。"
+    },
+    {
+      "id": "eng_U3-06",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "General information: (1) ________ = bacteria and viruses that can cause diseases.",
+      "answer": "Germs",
+      "explanation": "课件 Slide 17 官方答案：Germs。"
+    },
+    {
+      "id": "eng_U3-07",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "General information: Most germs are (2) __________ to us!",
+      "answer": "not harmful",
+      "explanation": "课件 Slide 17 官方答案：not harmful。"
+    },
+    {
+      "id": "eng_U3-08",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Money: (3) _________ and coins pick up bacteria / viruses as they circulate.",
+      "answer": "Banknotes",
+      "explanation": "课件 Slide 17 官方答案：Banknotes。"
+    },
+    {
+      "id": "eng_U3-09",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Money: Banknotes and (4) ________ pick up bacteria / viruses as they circulate.",
+      "answer": "coins",
+      "explanation": "课件 Slide 17 官方答案：coins。"
+    },
+    {
+      "id": "eng_U3-10",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Recirculated air: Air filters on planes remove roughly (5) ________% of bacteria and viruses.",
+      "answer": "99.9",
+      "explanation": "课件 Slide 18 官方答案：99.9。"
+    },
+    {
+      "id": "eng_U3-11",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Recirculated air: Plane air is refreshed (6) ___________ times an hour.",
+      "answer": "20",
+      "explanation": "课件 Slide 18 官方答案：20（或英文拼写 twenty）。",
+      "altAnswers": [
+        "twenty"
+      ]
+    },
+    {
+      "id": "eng_U3-12",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Recirculated air: Office air is refreshed (7) ___________ times an hour.",
+      "answer": "12",
+      "explanation": "课件 Slide 18 官方答案：12（或英文拼写 twelve）。",
+      "altAnswers": [
+        "twelve"
+      ]
+    },
+    {
+      "id": "eng_U3-13",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Kitchens: Cleaning with sponges + cloths may (8) ________ germs.",
+      "answer": "spread",
+      "explanation": "课件 Slide 18 官方答案：spread。"
+    },
+    {
+      "id": "eng_U3-14",
+      "type": "fill",
+      "typeLabel": "听力填空",
+      "topic": "U3 · Listening 1 - Close listening Task 1",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "Kitchens: \"Five-second rule\" = a myth. Any food dropped on the floor is (9) ________ to eat.",
+      "answer": "unsafe",
+      "explanation": "课件 Slide 18 官方答案：unsafe。"
+    },
+    {
+      "id": "eng_U3-15",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Critical thinking - Either-or fallacy Task 2",
+      "sourceAudio": "Part of Germ myths.mp3 / U3 periods 1&2 Slide 56",
+      "stem": "Try not to worry about the interview. You’ll either get the job or you won’t.",
+      "options": [
+        "True.",
+        "Either-or fallacy."
+      ],
+      "answer": 0,
+      "explanation": "得到这份工作或得不到是完全互斥且穷尽的两种结果，不属于非此即彼谬误，选 A。"
+    },
+    {
+      "id": "eng_U3-16",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Critical thinking - Either-or fallacy Task 2",
+      "sourceAudio": "U3 periods 1&2 Slide 56",
+      "stem": "Look, you’ve either finished the assignment or you haven’t.",
+      "options": [
+        "True.",
+        "Either-or fallacy."
+      ],
+      "answer": 0,
+      "explanation": "完成或未完成没有第三种逻辑状态，陈述属实，选 A。"
+    },
+    {
+      "id": "eng_U3-17",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Critical thinking - Either-or fallacy Task 2",
+      "sourceAudio": "U3 periods 1&2 Slide 56",
+      "stem": "There are only two types of people in the world – those who like getting up early and those who don’t.",
+      "options": [
+        "True.",
+        "Either-or fallacy."
+      ],
+      "answer": 1,
+      "explanation": "忽视了中间情况（如视具体情况而定的人），把世界简单划分为两类，属于非此即彼谬误，选 B。"
+    },
+    {
+      "id": "eng_U3-18",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Critical thinking - Either-or fallacy Task 2",
+      "sourceAudio": "U3 periods 1&2 Slide 56",
+      "stem": "There’s no excuse for unemployment. If you don’t have a job, you must be lazy.",
+      "options": [
+        "True.",
+        "Either-or fallacy."
+      ],
+      "answer": 1,
+      "explanation": "失业还有经济环境、疾病、转行过渡等多种原因，不能简单归结为懒惰，属于非此即彼谬误，选 B。"
+    },
+    {
+      "id": "eng_U3-19",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "What was the main cause of the schistosomiasis outbreak in Senegal?",
+      "options": [
+        "A lack of medicine.",
+        "The construction of a new dam.",
+        "Toxins in the meat.",
+        "Eating snails caught from the river."
+      ],
+      "answer": 1,
+      "explanation": "原文定位：\"scientists traced the problem back to the dam.\" 迪亚马大坝修建改变了水流和虾的栖息地，导致虾灭绝、螺激增、血吸虫病爆发，故选 B。"
+    },
+    {
+      "id": "eng_U3-20",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "What was the objective of the Project Crevette?",
+      "options": [
+        "To change the flow of the river.",
+        "To give people medicine to treat the disease.",
+        "To reintroduce prawns to the river.",
+        "To get rid of the snails."
+      ],
+      "answer": 2,
+      "explanation": "原文定位：\"restore the environmental conditions of the river so the prawns would be able to live there again.\" 计划核心目标是恢复生态环境、重新引入虾，故选 C。"
+    },
+    {
+      "id": "eng_U3-21",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "What was the main cause of the lytico-bodig outbreak in Guam?",
+      "options": [
+        "Toxins in the meat.",
+        "Unclean water.",
+        "Toxins in the bread.",
+        "Overhunting of the flying fox."
+      ],
+      "answer": 0,
+      "explanation": "原文定位：\"confirmed that flying fox meat was the cause of the epidemic.\" 狐蝠吃了苏铁种子后肉中积聚高浓度毒素，故选 A。"
+    },
+    {
+      "id": "eng_U3-22",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Global listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "What did the two case studies demonstrate?",
+      "options": [
+        "Humans are easily infected with diseases.",
+        "Various factors need to be considered when investigating a disease.",
+        "Researching diseases can cost a lot of money.",
+        "Women are more inclined to pick up some diseases than men."
+      ],
+      "answer": 1,
+      "explanation": "原文定位：\"these are just two examples of the various factors that need to be taken into account when investigating an unusual incidence of a disease.\" 故选 B。"
+    },
+    {
+      "id": "eng_U3-23",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "Schistosomiasis is caused by a parasite that lives in river prawns.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "寄生虫由淡水螺（freshwater snails）释放到河中，而非河虾（prawns），故错误。"
+    },
+    {
+      "id": "eng_U3-24",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "The construction of the Diama Dam changed the flow of the river.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "原文：\"the construction of the dam caused the water in the river to flow differently.\" 故正确。"
+    },
+    {
+      "id": "eng_U3-25",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "The prawns’ extinction was caused by the changes made to their habitat.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "原文：\"This, in turn, changed the prawns’ natural habitat, and eventually led to their extinction.\" 故正确。"
+    },
+    {
+      "id": "eng_U3-26",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "The snail population increased because they had no natural predators.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "原文：\"With no natural predators left in the river, the snail population increased rapidly.\" 故正确。"
+    },
+    {
+      "id": "eng_U3-27",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "More snails in the river resulted in fewer cases of schistosomiasis.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "原文：\"More snails led to more parasites in the river water, and suddenly many people started to become very ill.\" 应该是更多病例，故错误。"
+    },
+    {
+      "id": "eng_U3-28",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "Lytico-bodig was caused by a toxin in flour.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "苏铁种子经过多次清洗去除了大部分毒素，面粉不是病因，真正病因是狐蝠肉，故错误。"
+    },
+    {
+      "id": "eng_U3-29",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "Disease led to a decline in the flying fox population.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "原文：\"when the flying fox population declined due to overhunting\"，是过度捕猎导致狐蝠数量下降，故错误。"
+    },
+    {
+      "id": "eng_U3-30",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Close listening Task 1",
+      "sourceAudio": "Listening 2 Disease detectives.mp3",
+      "stem": "The incidence of lytico-bodig started to decrease when people stopped eating the flying fox.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "原文是过度捕猎导致狐蝠数量减少后发病率随之下降，并非因为人们主动停止食用狐蝠，故错误。"
+    },
+    {
+      "id": "eng_U3-31",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2-Academic listening skill-Task 2.mp3",
+      "stem": "The boss was busy, so her secretary took a message. — \"Her secretary took a message\" is a(n) __________.",
+      "options": [
+        "Cause",
+        "Effect",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 46 官方答案：Effect。老板忙是原因，秘书留言是结果。"
+    },
+    {
+      "id": "eng_U3-32",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2-Academic listening skill-Task 2.mp3",
+      "stem": "Since people can do many things at home via the Internet, it is not necessary for them to find a job outside. — \"People can do many things at home via the Internet\" is a(n) __________.",
+      "options": [
+        "Cause",
+        "Effect",
+        "Both"
+      ],
+      "answer": 0,
+      "explanation": "课件 Slide 46 官方答案：Cause。"
+    },
+    {
+      "id": "eng_U3-33",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2-Academic listening skill-Task 2.mp3",
+      "stem": "The ship struck on a rock and oil spilled into the water, which led to the death of many fish. — \"Oil spilled into the water\" is a(n) __________.",
+      "options": [
+        "Cause",
+        "Effect",
+        "Both"
+      ],
+      "answer": 2,
+      "explanation": "课件 Slide 46 官方答案：Both。漏油既是撞礁的结果，又是鱼死亡的原因。"
+    },
+    {
+      "id": "eng_U3-34",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2-Academic listening skill-Task 2.mp3",
+      "stem": "A tornado blew the roof off the house and as a result, the family had to find another place to live in. — \"A tornado blew the roof off the house\" is a(n) __________.",
+      "options": [
+        "Cause",
+        "Effect",
+        "Both"
+      ],
+      "answer": 0,
+      "explanation": "课件 Slide 46 官方答案：Cause。"
+    },
+    {
+      "id": "eng_U3-35",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2-Academic listening skill-Task 2.mp3",
+      "stem": "Due to a lack of data, we could not finish the dissertation. — \"We could not finish the dissertation\" is a(n) __________.",
+      "options": [
+        "Cause",
+        "Effect",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "课件 Slide 46 官方答案：Effect。"
+    },
+    {
+      "id": "eng_U3-36",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 2 - Academic listening skill Task 2",
+      "sourceAudio": "Listening 2-Academic listening skill-Task 2.mp3",
+      "stem": "People have to wear masks due to the COVID-19 pandemic, and consequently, the incidence of the flu decreases. — \"People have to wear masks\" is a(n) __________.",
+      "options": [
+        "Cause",
+        "Effect",
+        "Both"
+      ],
+      "answer": 2,
+      "explanation": "课件 Slide 46 官方答案：Both。戴口罩既是新冠疫情的结果，又是流感发病率下降的原因。"
+    },
+    {
+      "id": "eng_U3-37",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Cross-cultural Video - TCM",
+      "sourceAudio": "U3素材动画-扁鹊.mp4",
+      "stem": "TCM focuses on treating the diseases rather than preventing the diseases from happening.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "中医核心思想强调“治未病”（预防为主），故错误。"
+    },
+    {
+      "id": "eng_U3-38",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Cross-cultural Video - TCM",
+      "sourceAudio": "U3素材动画-扁鹊.mp4",
+      "stem": "Yin and yang are static in the universe and the human body.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "阴阳处于动态平衡（dynamic balance）之中，并非静止不变，故错误。"
+    },
+    {
+      "id": "eng_U3-39",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Cross-cultural Video - TCM",
+      "sourceAudio": "U3素材动画-扁鹊.mp4",
+      "stem": "According to TCM, the imbalance between yin and yang in the human body will cause diseases.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "中医认为阴阳失衡会导致疾病，故正确。"
+    },
+    {
+      "id": "eng_U3-40",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Cross-cultural Video - TCM",
+      "sourceAudio": "U3素材动画-扁鹊.mp4",
+      "stem": "Tu Youyou is the first to discover the medicinal value of the herb qinghao.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 1,
+      "explanation": "青蒿的药用价值在我国古代医籍（如葛洪《肘后备急方》）中早有记载，屠呦呦团队是首次成功提取青蒿素，故错误。"
+    },
+    {
+      "id": "eng_U3-41",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Cross-cultural Video - TCM",
+      "sourceAudio": "U3素材动画-扁鹊.mp4",
+      "stem": "Cupping is used to treat back and joint pain.",
+      "options": [
+        "True.",
+        "False."
+      ],
+      "answer": 0,
+      "explanation": "拔罐（cupping）常用于缓解背部与关节疼痛，故正确。"
+    },
+    {
+      "id": "eng_U3-42",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Academic listening skill Task 2 (converted to single choice)",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "How does Dr. Mitchell respond to the host's question: 'Dr. Mitchell, what exactly are germs?'",
+      "options": [
+        "Actually, the air you breathe on a plane is pretty fresh.",
+        "Exactly. There are lots of different ways to get sick on a plane, but it's very unlikely to be caused by recirculated air.",
+        "While it is true that germs are everywhere, it's a myth that all germs are dangerous.",
+        "By germs, we mean bacteria and viruses that can cause diseases."
+      ],
+      "answer": 3,
+      "explanation": "原匹配题转单选：主持人问病菌的定义，米切尔博士回答病菌是指能引起疾病的细菌和病毒（1-D）。"
+    },
+    {
+      "id": "eng_U3-43",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Academic listening skill Task 2 (converted to single choice)",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "How does Dr. Mitchell respond to the host's question: 'Is it true that dangerous germs are all around us?'",
+      "options": [
+        "Actually, the air you breathe on a plane is pretty fresh.",
+        "While it is true that germs are everywhere, it's a myth that all germs are dangerous.",
+        "By germs, we mean bacteria and viruses that can cause diseases.",
+        "Erm ..., no. To clarify, I'm saying we need to keep in mind that just because germs exist everywhere, this doesn't mean that ALL germs we come in contact with cause diseases."
+      ],
+      "answer": 1,
+      "explanation": "原匹配题转单选：对应课件原选项 C（虽然病菌无处不在，但并非所有病菌都危险，2-C）。"
+    },
+    {
+      "id": "eng_U3-44",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Academic listening skill Task 2 (converted to single choice)",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "How does Dr. Mitchell respond to the host's question: 'So you mean that we don't need to worry about germs so much?'",
+      "options": [
+        "Erm ..., no. To clarify, I'm saying we need to keep in mind that just because germs exist everywhere, this doesn't mean that ALL germs we come in contact with cause diseases.",
+        "While it is true that germs are everywhere, it's a myth that all germs are dangerous.",
+        "Actually, the air you breathe on a plane is pretty fresh.",
+        "Exactly. There are lots of different ways to get sick on a plane, but it's very unlikely to be caused by recirculated air."
+      ],
+      "answer": 0,
+      "explanation": "原匹配题转单选：对应课件原选项 E，博士澄清并非所有接触的病菌都会致病（3-E）。"
+    },
+    {
+      "id": "eng_U3-45",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Academic listening skill Task 2 (converted to single choice)",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "How does Dr. Mitchell respond to the host's question: 'Is it true that breathing in recirculated air on flights makes passengers sick?'",
+      "options": [
+        "Actually, the air you breathe on a plane is pretty fresh.",
+        "Exactly. There are lots of different ways to get sick on a plane, but it's very unlikely to be caused by recirculated air.",
+        "While it is true that germs are everywhere, it's a myth that all germs are dangerous.",
+        "By germs, we mean bacteria and viruses that can cause diseases."
+      ],
+      "answer": 0,
+      "explanation": "原匹配题转单选：对应课件原选项 A，博士回应飞机上的空气其实相当新鲜（4-A）。"
+    },
+    {
+      "id": "eng_U3-46",
+      "type": "choice",
+      "typeLabel": "听力单选",
+      "topic": "U3 · Listening 1 - Academic listening skill Task 2 (converted to single choice)",
+      "sourceAudio": "Listening 1 Germ myths.mp3",
+      "stem": "How does Dr. Mitchell respond to the host's question: 'So, your main point is that the recirculated air isn't the way that germs are spread on flights.'",
+      "options": [
+        "Actually, the air you breathe on a plane is pretty fresh.",
+        "Exactly. There are lots of different ways to get sick on a plane, but it's very unlikely to be caused by recirculated air.",
+        "While it is true that germs are everywhere, it's a myth that all germs are dangerous.",
+        "By germs, we mean bacteria and viruses that can cause diseases."
+      ],
+      "answer": 1,
+      "explanation": "原匹配题转单选：对应课件原选项 B，博士表示赞同并总结（5-B）。"
+    }
+  ]
+}
