@@ -1,9 +1,9 @@
 {
-  "appVersionName": "2.5.0",
-  "appVersionCode": 250,
+  "appVersionName": "2.6.0",
+  "appVersionCode": 260,
   "contentVersion": 6,
-  "changelog": "新增英语阅读理解题库;匹配题已拆分、填空题已转为选择题。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.5.0/app-release.apk",
+  "changelog": "新增英语翻译模块（优化译文、离线适配深浅主题、修复闪卡跳题与遮挡逻辑 Bug）；内置完整英语阅读理解题库（253 题）。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release_v2.6.0.apk",
   "subjects": [
     {
       "id": "eng",
