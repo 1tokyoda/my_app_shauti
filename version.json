@@ -1,9 +1,9 @@
 {
   "appVersionName": "2.6.0",
   "appVersionCode": 260,
-  "contentVersion": 6,
-  "changelog": "新增英语翻译模块（优化译文、离线适配深浅主题、修复闪卡跳题与遮挡逻辑 Bug）；内置完整英语阅读理解题库（253 题）。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release_v2.6.0.apk",
+  "contentVersion": 8,
+  "changelog": "重新更新政治题库（新时代理论与实践）为最新全题型客观题库：单选 50 + 多选 32 + 判断 33，共 115 题。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release.apk",
   "subjects": [
     {
       "id": "eng",
@@ -20,7 +20,7 @@
     {
       "id": "era",
       "name": "新时代理论与实践",
-      "version": 1,
+      "version": 3,
       "url": "banks/era.json"
     },
     {
