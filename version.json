@@ -3,7 +3,7 @@
   "appVersionCode": 260,
   "contentVersion": 10,
   "changelog": "剔除英语听力中全部 30 道二选一题目，保留 85 道带对应音视频的多选与填空听力题.",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release.apk",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release_v2.6.0.apk",
   "subjects": [
     {
       "id": "eng",
