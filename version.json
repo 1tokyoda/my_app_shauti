@@ -1,14 +1,14 @@
 {
   "appVersionName": "2.6.0",
   "appVersionCode": 260,
-  "contentVersion": 8,
-  "changelog": "重新更新政治题库（新时代理论与实践）为最新全题型客观题库：单选 50 + 多选 32 + 判断 33，共 115 题。",
+  "contentVersion": 9,
+  "changelog": "升级全部 115 道英语听力题解析：新增题干中文译文、答案中文释义与干扰项说明。",
   "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release.apk",
   "subjects": [
     {
       "id": "eng",
       "name": "英语",
-      "version": 2,
+      "version": 3,
       "url": "banks/eng.json"
     },
     {
