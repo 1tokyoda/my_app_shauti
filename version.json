@@ -1,14 +1,14 @@
 {
   "appVersionName": "2.5.0",
   "appVersionCode": 250,
-  "contentVersion": 5,
-  "changelog": "新增英语板块（听力单选/填空、阅读与翻译框架）；支持重刷进度、分批错题测试、独立收藏夹与题库分科切换。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.5.0/app-release_v2.5.0.apk",
+  "contentVersion": 6,
+  "changelog": "新增英语阅读理解题库;匹配题已拆分、填空题已转为选择题。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.5.0/app-release.apk",
   "subjects": [
     {
       "id": "eng",
       "name": "英语",
-      "version": 1,
+      "version": 2,
       "url": "banks/eng.json"
     },
     {
