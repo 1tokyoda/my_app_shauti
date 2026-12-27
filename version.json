@@ -1,7 +1,7 @@
 {
   "appVersionName": "2.7.0",
   "appVersionCode": 270,
-  "contentVersion": 11,
+  "contentVersion": 12,
   "changelog": "政治题库升级至 v4（共 231 题）：新增「进阶练习」板块收录 116 道高阶辨析与 2025—2026 时政题（82 单选 + 34 多选），并升级 30 道旧政治题的教材真实名词干扰项。",
   "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.7.0/app-release_v2.7.0.apk",
   "subjects": [
