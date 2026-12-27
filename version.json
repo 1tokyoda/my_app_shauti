@@ -1,9 +1,9 @@
 {
-  "appVersionName": "2.6.0",
-  "appVersionCode": 260,
+  "appVersionName": "2.7.0",
+  "appVersionCode": 270,
   "contentVersion": 11,
-  "changelog": "剔除英语听力中全部 30 道二选一题目，保留 85 道带对应音视频的多选与填空听力题.",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.6.0/app-release_v2.6.0.apk",
+  "changelog": "政治题库升级至 v4（共 231 题）：新增「进阶练习」板块收录 116 道高阶辨析与 2025—2026 时政题（82 单选 + 34 多选），并升级 30 道旧政治题的教材真实名词干扰项。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.7.0/app-release_v2.7.0.apk",
   "subjects": [
     {
       "id": "eng",
@@ -20,7 +20,7 @@
     {
       "id": "era",
       "name": "新时代理论与实践",
-      "version": 3,
+      "version": 4,
       "url": "banks/era.json"
     },
     {
