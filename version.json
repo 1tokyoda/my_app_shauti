@@ -1,10 +1,22 @@
 {
-  "appVersionName": "2.7.0",
-  "appVersionCode": 270,
+  "appVersionName": "2.8.0",
+  "appVersionCode": 280,
   "contentVersion": 12,
-  "changelog": "政治题库升级至 v4（共 231 题）：新增「进阶练习」板块收录 116 道高阶辨析与 2025—2026 时政题（82 单选 + 34 多选），并升级 30 道旧政治题的教材真实名词干扰项。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.7.0/app-release_v2.7.0.apk",
+  "changelog": "调整科目优先级为「算法→机器学习→英语→政治」；算法题库升至 v3（264 题：补齐 4 道缺失 A* 选择/填空，补全并优化 63 道填空与弱解析）；复习区新增「算法简答题背诵库」（23 条去重高频简答与名词解释）。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.8.0/app-release_v2.8.0.apk",
   "subjects": [
+    {
+      "id": "algo",
+      "name": "算法设计与分析",
+      "version": 3,
+      "url": "banks/algo.json"
+    },
+    {
+      "id": "ml",
+      "name": "机器学习",
+      "version": 3,
+      "url": "banks/ml.json"
+    },
     {
       "id": "eng",
       "name": "英语",
@@ -12,22 +24,10 @@
       "url": "banks/eng.json"
     },
     {
-      "id": "algo",
-      "name": "算法设计与分析",
-      "version": 2,
-      "url": "banks/algo.json"
-    },
-    {
       "id": "era",
       "name": "新时代理论与实践",
       "version": 4,
       "url": "banks/era.json"
-    },
-    {
-      "id": "ml",
-      "name": "机器学习",
-      "version": 3,
-      "url": "banks/ml.json"
     }
   ]
 }
