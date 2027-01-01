@@ -1,14 +1,14 @@
 {
-  "appVersionName": "2.8.0",
-  "appVersionCode": 280,
-  "contentVersion": 12,
-  "changelog": "调整科目优先级为「算法→机器学习→英语→政治」；算法题库升至 v3（264 题：补齐 4 道缺失 A* 选择/填空，补全并优化 63 道填空与弱解析）；复习区新增「算法简答题背诵库」（23 条去重高频简答与名词解释）。",
-  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.8.0/app-release_v2.8.0.apk",
+  "appVersionName": "2.8.1",
+  "appVersionCode": 281,
+  "contentVersion": 13,
+  "changelog": "彻底去重算法题库（v4，共 202 题，移除 62 道重复题），并深度升级 65 道重难点题目的原理解析与反例说明。",
+  "apkUrl": "https://github.com/1tokyoda/my_app_shauti/releases/download/v2.8.1/app-release_v2.8.1.apk",
   "subjects": [
     {
       "id": "algo",
       "name": "算法设计与分析",
-      "version": 3,
+      "version": 4,
       "url": "banks/algo.json"
     },
     {
